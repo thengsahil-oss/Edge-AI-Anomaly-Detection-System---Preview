@@ -1,0 +1,23 @@
+==========================================================================================
+END-TO-END EDGE AI ANOMALY DETECTION SYSTEM - DEMO SUMMARY
+==========================================================================================
+
+Date: 2026-06-15T04:25:10
+
+SYSTEM CONFIGURATION:
+  - Sampling Rate: 250 Hz
+  - Sequence Length: 100
+  - Threshold: 0.05
+
+TEST DATA:
+  - Duration: 35.0 seconds
+  - Total Points: 8750
+
+RESULTS:
+  - True Anomalies: 1250
+  - Detected Anomalies: 3769
+  - Accuracy: 55.53%
+  - Precision: 14.96%
+  - Recall: 45.12%
+  - F1 Score: 22.47%
+

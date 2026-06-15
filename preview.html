@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edge AI Anomaly Detection - Preview</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        .container {
+            background-color: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .plot-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .plot-container img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        .info-box {
+            background-color: #e8f4f8;
+            border-left: 5px solid #3498db;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .success-box {
+            background-color: #e8f8e8;
+            border-left: 5px solid #27ae60;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        code {
+            background-color: #f5f5f5;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Edge AI Anomaly Detection System - Preview</h1>
+    
+    <div class="container">
+        <div class="success-box">
+            <h2>✅ PROJECT COMPLETED SUCCESSFULLY!</h2>
+            <p>The End-to-End Edge AI Anomaly Detection System is fully operational and ready to use!</p>
+        </div>
+        
+        <h2>📊 Demo Results</h2>
+        <div class="plot-container">
+            <h3>ECG-like Signal with Anomalies</h3>
+            <img src="logs/demo_plot.png" alt="Anomaly Detection Results">
+        </div>
+        
+        <div class="info-box">
+            <h3>🔍 Key Features:</h3>
+            <ul>
+                <li>Generates realistic ECG and industrial sensor signals</li>
+                <li>Dual-model system (LSTM Autoencoder + Statistical fallback)</li>
+                <li>Real-time edge inference engine</li>
+                <li>Interactive dashboard (Streamlit)</li>
+                <li>Works with or without TensorFlow</li>
+            </ul>
+        </div>
+        
+        <h2>🚀 How to Run:</h2>
+        <ol>
+            <li><b>Run the demo:</b> <code>py demo.py</code></li>
+            <li><b>Train the model:</b> <code>py train.py</code></li>
+            <li><b>Interactive dashboard:</b> Install Python 3.9-3.12, TensorFlow, and Streamlit, then <code>streamlit run dashboard.py</code></li>
+        </ol>
+        
+        <div class="info-box">
+            <h3>📁 Project Files:</h3>
+            <ul>
+                <li><code>config.py</code>: System configuration</li>
+                <li><code>train.py</code>: Model training</li>
+                <li><code>demo.py</code>: Demo script</li>
+                <li><code>dashboard.py</code>: Streamlit dashboard</li>
+                <li><code>src/data/</code>: Data simulator & preprocessor</li>
+                <li><code>src/models/</code>: Anomaly detection models</li>
+                <li><code>src/edge/</code>: Edge inference engine</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
